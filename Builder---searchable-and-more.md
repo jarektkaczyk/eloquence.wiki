@@ -49,4 +49,6 @@ Then we can do this:
 >>> User::search('foo bar', ['name', 'posts.title', 'posts.categories.name', 'profile.address.city'])->get()
 ```
 
+`Searchable` feature is based on great https://github.com/nicolaslopezj/searchable trait, only it's more than 4 times faster and gives you huge flexibility - pretty much everything is done for you under the hood.
+
 ...
