@@ -3,7 +3,7 @@
 3. Usage basics
 4. Extensions:
   1. Eloquence base trait
-  2. [Eloquence Builder](https://github.com/jarektkaczyk/eloquence/wiki/Builder-searchable-and-more)
+  2. [Builder - Searchable + more](https://github.com/jarektkaczyk/eloquence/wiki/Builder-searchable-and-more)
   3. Validable
   4. Metable
   5. Mappable
