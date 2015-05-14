@@ -1,4 +1,4 @@
-1. Home
+1. [Home](https://github.com/jarektkaczyk/eloquence/wiki)
 2. [Introduction](https://github.com/jarektkaczyk/eloquence/wiki)
 3. Installation
 4. Usage basics
