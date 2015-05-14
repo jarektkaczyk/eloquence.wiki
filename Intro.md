@@ -1,5 +1,4 @@
-## Eloquence aims to be one-to-rule-them-all package
-### for the [Eloquent ORM](http://laravel.com/docs/eloquent). 
+### Eloquence aims to be one-to-rule-them-all package for the [Eloquent ORM](http://laravel.com/docs/eloquent)
 
 All-in-one in that it provides a good deal of extensions, that you can drop in your models selectively in order to add only chosen features that you need. Without bloating eloquent to excess.
 
