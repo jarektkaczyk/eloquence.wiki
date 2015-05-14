@@ -10,4 +10,4 @@
  - [Mutable](https://github.com/jarektkaczyk/eloquence/wiki/Mutable)
 5. Services:
  - [Mutator](https://github.com/jarektkaczyk/eloquence/wiki/Mutator)
- - [Relations Joiner](https://github.com/jarektkaczyk/eloquence/wiki/Jo -i
+ - [Relations Joiner](https://github.com/jarektkaczyk/eloquence/wiki/Joiner)
