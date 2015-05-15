@@ -12,7 +12,13 @@ Eloquence Builder ships with a few addons to the base eloquent query builder. Th
 
 ### Searchable
 
-tldr; You can easily search through any columns on the model's table or any of its relations (no-matter-how-deeply-nested) and return the result sorted by search relevance (with possible weight for each column).
+**tldr;** You can easily search through any columns on the model's table or any of its relations (no-matter-how-deeply-nested) and return the result sorted by search relevance (with possible weight for each column).
+
+ - [x] automaticaly handles relations, including pivots and 'through' tables
+ - [x] supports pagination
+ - [x] optimized for speed
+ - [x] allows combination of words & phrases to search for with `"`
+ - [x] supports all query builder methods, including `orderBy`, `select`, `groupBy` etc
 
 Let's see it in action:
 
