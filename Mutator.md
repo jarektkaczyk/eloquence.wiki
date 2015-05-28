@@ -2,7 +2,7 @@
 
 Mutator is a simple service that provides easy way to mutate any value through one or more `callables` in a pipeline-like manner.
 
-A callable might be any of the following:
+**A callable might be any of the following:**
 
 * php internal function - eg. `strtolower`
 * user defined function - eg. `str_slug`
