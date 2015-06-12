@@ -132,7 +132,7 @@ Example usage:
 
 ### <a name="easy-integration-with-form-requests"></a>Easy integration with form requests
 
-Chances are, you are using `Form Reuqests` extensively in your Laravel web app. That said, you might be afraid of the duplication of the rules in both model and corresponding form request, but worry no more.
+Chances are, you are using `Form Requests` extensively in your Laravel web app. That said, you might be afraid of the duplication of the rules in both model and corresponding form request, but worry no more.
 
 Here's how easily you can integrate your validable model and form request:
 
