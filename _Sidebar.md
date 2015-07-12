@@ -3,7 +3,7 @@
 3. [Usage basics](https://github.com/jarektkaczyk/eloquence/wiki/Basics)
 4. Extensions:
  - [Eloquence base trait](https://github.com/jarektkaczyk/eloquence/wiki/Base)
- - [Eloquence Builder](https://github.com/jarektkaczyk/eloquence/wiki/Builder-searchable-and-more)
+ - [Searchable Builder](https://github.com/jarektkaczyk/eloquence/wiki/Builder-searchable-and-more)
  - [Validable](https://github.com/jarektkaczyk/eloquence/wiki/Validable)
  - [Metable](https://github.com/jarektkaczyk/eloquence/wiki/Metable)
  - [Mappable](https://github.com/jarektkaczyk/eloquence/wiki/Mappable)
