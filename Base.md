@@ -24,7 +24,7 @@ Eloquence hooks on the `Model` in order to apply enhancements to the core method
 It lets you use addons as a stack (custom implementation - [Pipeline](https://github.com/jarektkaczyk/eloquence/blob/5.1/src/Pipeline/Pipeline.php) similar to the one used in the Laravel core by middlewares). It evaluates the addons (traits) in either FIFO or LIFO manner, depending on the method, so **the order of the traits matters**.
 
 For example `getAttribute` falls into line with FIFO rule:
-```
+```php
 class User extends Model {
   use Eloquence;
   use Mappable, Mutable;
@@ -42,7 +42,7 @@ $user->name
 ```
 
 while `setAttribute` aheres to LIFO:
-```
+```php
 $user->name = 'Jarek Tkaczyk'
 // calls:
 // 1. Mutable mutates value
