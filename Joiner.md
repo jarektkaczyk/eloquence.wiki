@@ -1,1 +1,1 @@
-soon..
+See [Builder#joining-relations](https://github.com/jarektkaczyk/eloquence/wiki/Builder-searchable-and-more#joining-relations)
