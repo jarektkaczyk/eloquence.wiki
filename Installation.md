@@ -7,6 +7,10 @@ Package requires **PHP 5.5.9+ (v5.1)** / **PHP 5.4+ (v0.4)** and works with **La
     ```
         "require": {
             ...
+            "sofa/eloquence": "~5.2@dev", // for Laravel 5.2+
+            
+            // OR
+            ...
             "sofa/eloquence": "~5.1@dev", // for Laravel 5.1+
             
             // OR
