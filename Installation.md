@@ -1,6 +1,6 @@
 # Getting started
 
-Package requires **PHP 5.5.9+ (v5.1)** / **PHP 5.4+ (v0.4)** and works with **Laravel 5+**.
+Package requires **PHP 5.6.4+ (v5.3)** / PHP 5.5.9+ (v5.1|5.2) / PHP 5.4+ (v0.4) and works with **Laravel 5+**.
 
 
 1. Require the package in your `composer.json`:
