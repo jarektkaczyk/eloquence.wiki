@@ -6,15 +6,16 @@ Package requires **PHP 5.5.9+ (v5.1)** / **PHP 5.4+ (v0.4)** and works with **La
 1. Require the package in your `composer.json`:
     ```
         "require": {
-            ...
-            "sofa/eloquence": "~5.2@dev", // for Laravel 5.2+
+            "sofa/eloquence": "~5.3", // for Laravel 5.3+
             
             // OR
-            ...
-            "sofa/eloquence": "~5.1@dev", // for Laravel 5.1+
+            "sofa/eloquence": "~5.2", // for Laravel 5.2+
             
             // OR
-            "sofa/eloquence": "~0.4@dev", // for Laravel 5.0.*
+            "sofa/eloquence": "~5.1", // for Laravel 5.1+
+            
+            // OR
+            "sofa/eloquence": "~0.4", // for Laravel 5.0.*
             ...
         },
 
