@@ -5,7 +5,9 @@ It requires additional table in your db. You can find the migration under `Sofa\
 Use it to add meta-attributes to your model, if it has arbitrary number of attributes. For example `Hotel` or `Product`:
 
 ```php
-<?php namespace App;
+<?php 
+
+namespace App;
 
 use Sofa\Eloquence\Eloquence; // base trait
 use Sofa\Eloquence\Metable; // extension trait
@@ -17,6 +19,12 @@ class Hotel extends \Eloquent {
 ```
 
 It's just like working with normal attributes - see it in action:
+
+Start tinker and run each of the commands below
+
+```bash
+php artisan tinker
+```
 
 ```php
 // Assign attributes as usually..
