@@ -69,7 +69,7 @@ php artisan tinker
 >>> $skiHotel->activities = ['trekking', 'cross-country', 'husky-village']
 >>> $skiHotel->garage = 'yes, 10EUR/day'
 >>> $skiHotel->save()
->>> $skiHotel = Product::latest()->first()
+>>> $skiHotel = App\Hotel::latest()->first()
 => <App\Hotel #0000000057b8af54000000000f50d29e> {
        id: 107,
        name: "Alexander",
