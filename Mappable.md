@@ -69,7 +69,7 @@ User::where('first_name', 'Romain Lanz')->toSql(); // uses whereHas
 // ) >= 1
  
 // Order by related field
-User::orderBy('first_name', 'Romain Lanz')->toSql(); // uses joins
+User::orderBy('first_name')->toSql(); // uses joins
 // select users.* from users
 //   left join profiles on users.profile_id = profiles.id
 //   order by profiles.first_name asc
