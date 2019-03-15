@@ -20,6 +20,8 @@ Eloquence Builder ships with a few addons to the base eloquent query builder. Th
  - [x] allows combination of words & phrases to search for with `"`
  - [x] supports all query builder methods, including `orderBy`, `select`, `groupBy` etc
 
+**NOTE:** searchable uses non-strict `groupBy` clause which requires strict mode to be disabled in MySQL5.7+ (`'strict' => false` in your `config/database.php` will do).
+
 Let's see it in action:
 
 ```php
