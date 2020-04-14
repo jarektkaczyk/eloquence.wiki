@@ -18,9 +18,11 @@ Eloquence Builder ships with a few addons to the base eloquent query builder. Th
  - [x] supports pagination
  - [x] optimized for speed
  - [x] allows combination of words & phrases to search for with `"`
- - [x] supports all query builder methods, including `orderBy`, `select`, `groupBy` etc
+ - [x] supports (almost) all query builder methods, including `orderBy`, `select`, `groupBy` etc
 
-**NOTE:** searchable uses non-strict `groupBy` clause which requires strict mode to be disabled in MySQL5.7+ (`'strict' => false` in your `config/database.php` will do).
+### Limitations and requirements
+- searchable uses non-strict `groupBy` clause which requires strict mode to be disabled in MySQL5.7+ (`'strict' => false` in your `config/database.php` will do).
+- `withCount()` will not work properly in combination with searchable and `paginate()`. If you are experiencing this problem and know a solution, please submit a pull request.
 
 Let's see it in action:
 
